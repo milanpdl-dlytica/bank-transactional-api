@@ -1,0 +1,14 @@
+from fastapi import FastAPI
+
+from bank_transaction_api.schemas import (
+    Transaction,
+    TransactionCreate,
+)
+from bank_transaction_api.services import create_transaction
+
+app = FastAPI(title="Bank Transaction API")
+
+
+@app.post("/transactions", response_model=Transaction)
+def create_transaction_endpoint(data: TransactionCreate):
+    return create_transaction(data)
