@@ -1,0 +1,45 @@
+
+name: Python CI
+
+# When should this workflow run?
+on:
+  pull_request:
+    branches:
+      - main
+
+  push:
+    branches:
+      - main
+
+# Permissions granted to the workflow
+permissions:
+  contents: read
+
+# Jobs that GitHub Actions will execute
+jobs:
+  test:
+    name: Lint and Test
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Download repository code
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      # Step 2: Install uv
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+
+      # Step 3: Install project and dependencies
+      - name: Install dependencies
+        run: uv sync --locked --dev
+
+      # Step 4: Check code quality
+      - name: Run Ruff
+        run: uv run ruff check .
+
+      # Step 5: Execute automated tests
+      - name: Run tests
+        run: uv run pytest
