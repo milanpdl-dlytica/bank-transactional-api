@@ -1,6 +1,7 @@
-#
+import pytest
 from bank_transaction_api.schemas import TransactionCreate
 from bank_transaction_api.services import create_transaction
+from pydantic import ValidationError
 
 
 def test_create_transaction():
@@ -18,10 +19,6 @@ def test_create_transaction():
     assert transaction.currency == "NPR"
     assert transaction.sender == "ACC001"
     assert transaction.receiver == "ACC002"
-
-import pytest
-from pydantic import ValidationError
-
 
 def test_transaction_rejects_negative_amount():
     with pytest.raises(ValidationError):
