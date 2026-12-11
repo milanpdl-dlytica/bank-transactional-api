@@ -1,7 +1,8 @@
 import pytest
+from pydantic import ValidationError
+
 from bank_transaction_api.schemas import TransactionCreate
 from bank_transaction_api.services import create_transaction
-from pydantic import ValidationError
 
 
 def test_create_transaction():
