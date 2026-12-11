@@ -20,6 +20,7 @@ def test_create_transaction():
     assert transaction.sender == "ACC001"
     assert transaction.receiver == "ACC002"
 
+
 def test_transaction_rejects_negative_amount():
     with pytest.raises(ValidationError):
         TransactionCreate(
