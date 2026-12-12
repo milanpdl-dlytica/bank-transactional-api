@@ -9,6 +9,11 @@ from bank_transaction_api.services import create_transaction
 app = FastAPI(title="Bank Transaction API")
 
 
+
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
+
 @app.post("/transactions", response_model=Transaction)
 def create_transaction_endpoint(data: TransactionCreate):
     return create_transaction(data)
