@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price,stock_qty
+P01,Wireless Mouse,Electronics,1200,80
+P02,Keyboard,Electronics,1800,55
+P03,USB-C Cable,Accessories,450,150
+P04,Notebook,Stationery,120,300
+P05,Water Bottle,Lifestyle,650,90
+P06,Laptop Stand,Accessories,1500,40
+P07,Headphones,Electronics,3200,35
+P08,Pen Set,Stationery,250,200

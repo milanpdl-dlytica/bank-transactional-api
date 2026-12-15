@@ -12,6 +12,8 @@ RUN uv sync --frozen --no-dev --no-install-project
 COPY README.md ./
 # Copy application source code
 COPY src/ ./src/
+# Copy CSV datasets served by the GET endpoints
+COPY datasets/ ./datasets/
 
 # Install the project package now that src/ is present
 RUN uv sync --frozen --no-dev
