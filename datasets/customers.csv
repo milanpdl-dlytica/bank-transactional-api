@@ -1,0 +1,13 @@
+customer_id,customer_name,email,city,signup_date,segment
+C001,Aarav Sharma,aarav.sharma@email.com,Kathmandu,2024-01-12,Premium
+C002,Sita Karki,sita.karki@email.com,Pokhara,2024-02-03,Regular
+C003,Bibek Thapa,bibek@email.com,Lalitpur,2024-02-18,Regular
+C004,Nisha Gurung,nisha.g@email.com,Kathmandu,2024-03-01,Premium
+C005,Rohan Adhikari,,Bhaktapur,2024-03-15,Regular
+C006,Prakriti Rai,prakriti@email.com,Pokhara,2024-04-09,VIP
+C007,Manish KC,manish@email.com,Kathmandu,2024-04-22,Regular
+C008,Anu Shrestha,anu@email.com,Lalitpur,2024-05-11,Premium
+C009,Sujan Lama,sujan@email.com,Biratnagar,2024-06-02,Regular
+C010,Riya Basnet,riya@email.com,Pokhara,2024-06-20,Regular
+C011,Kiran Poudel,kiran@email.com,Kathmandu,2024-07-04,VIP
+C012,Maya Tamang,maya@email.com,Bhaktapur,2024-07-19,Regular
